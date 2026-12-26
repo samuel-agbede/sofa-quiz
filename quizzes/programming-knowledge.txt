@@ -1,0 +1,242 @@
+Title: Programming Knowledge
+Theme: party
+
+Q: What is a mistake in a computer program usually called?
+- A patch
+- A widget
+* A bug
+- A pixel
+Fact: In 1947, engineers found a real moth stuck inside a computer and taped it into their logbook.
+Level: easy
+
+Q: Which animal is the mascot of the Linux operating system?
+* A penguin
+- A dolphin
+- An elephant
+- A fox
+Fact: The penguin is called Tux. Larry Ewing drew it in 1996.
+Level: easy
+
+Q: What do programmers call code that repeats the same steps over and over?
+- A branch
+- A string
+- A comment
+* A loop
+Fact: Apple's old headquarters in California has the address 1 Infinite Loop.
+Level: easy
+
+Q: What message does a beginner's first program traditionally show?
+- Testing, testing
+* Hello, World!
+- Is anybody there?
+- Good morning!
+Fact: A famous 1978 book about the C language helped to make this tradition popular.
+Level: easy
+
+Q: What does error 404 on a web page mean?
+- Your password is wrong
+- The website is too busy
+* The page was not found
+- You are not connected to Wi-Fi
+Fact: Codes starting with 4 point to a problem with the request. Those starting with 5 blame the server.
+Level: easy
+
+Q: What is the Python programming language named after?
+* A comedy TV show
+- A type of snake
+- A monster in a Greek myth
+- Its creator's pet
+Fact: Guido van Rossum was reading scripts from Monty Python's Flying Circus when he needed a name.
+Level: medium
+
+Q: Ada Lovelace, who wrote about a planned computer in 1843, was the daughter of which poet?
+- John Keats
+- William Wordsworth
+- Percy Bysshe Shelley
+* Lord Byron
+Fact: The programming language Ada is named after her.
+Level: medium
+
+Q: Which data structure works like a pile of plates, where the last one on is the first one off?
+- A queue
+* A stack
+- A tree
+- A hash table
+Fact: Undo often works this way: the last thing you did is the first thing to be reversed.
+Level: medium
+
+Q: What is the binary number 1010 in everyday decimal?
+- 5
+- 12
+* 10
+- 20
+Fact: The places in 1010 are worth 8, 4, 2 and 1, so it means 8 plus 2.
+Level: medium
+
+Q: NASA lost the Mars Climate Orbiter in 1999 because its software teams mixed up what?
+- Time zones
+* Units of measurement
+- Left and right
+- Latitude and longitude
+Fact: One program gave its results in pound-force seconds, but another expected metric newton-seconds.
+Level: medium
+
+Q: What did the computer scientist Tony Hoare call his "billion-dollar mistake"?
+- The infinite loop
+- The global variable
+- The GOTO statement
+* The null reference
+Fact: He said he added it to a language in 1965 simply because it was so easy to do.
+Level: hard
+
+Q: If a tree data structure has 10 nodes, how many links join them together?
+* 9
+- 10
+- 11
+- 20
+Fact: Every node has one link up to its parent, except the root at the top, which has no parent.
+Level: hard
+
+Q: The programming language Java shares its name with a nickname for which drink?
+- Tea
+- Lemonade
+* Coffee
+- Hot chocolate
+Fact: Java was first called Oak, after a tree outside its creator's office.
+Level: easy
+
+Q: What do you call the small piece of data a website saves in your browser to remember you?
+- A bookmark
+* A cookie
+- A plug-in
+- A banner
+Fact: Web cookies were invented in 1994 by Lou Montulli, an engineer at Netscape.
+Level: easy
+
+Q: How many bits are there in a standard byte?
+- 2
+- 4
+- 10
+* 8
+Fact: Half a byte, which is 4 bits, is called a nibble.
+Level: easy
+
+Q: How do you say the name of the programming language C#?
+* C sharp
+- C hash
+- C pound
+- C hashtag
+Fact: In music, a sharp sign means that a note is played one semitone higher.
+Level: easy
+
+Q: In Git, which command saves a snapshot of your changes in the project's history?
+- git clone
+- git status
+* git commit
+- git fetch
+Fact: Linus Torvalds, the creator of Linux, started Git in 2005 to look after the Linux code.
+Level: medium
+
+Q: Grace Hopper's work was a big influence on which business programming language?
+- BASIC
+* COBOL
+- Pascal
+- Java
+Fact: She handed out 30 cm wires to show how far light travels in a billionth of a second.
+Level: medium
+
+Q: What is a value that can only be true or false called?
+* A Boolean
+- An integer
+- An array
+- A string
+Fact: It is named after George Boole, a 19th-century mathematician who turned logic into algebra.
+Level: medium
+
+Q: In JavaScript, what does 0.1 + 0.2 === 0.3 give you?
+- true
+- undefined
+- An error
+* false
+Fact: The sum comes out as 0.30000000000000004, because 0.1 has no exact binary form.
+Level: medium
+
+Q: What does the command git bisect help you find?
+- Files that are too large
+- Branches that nobody uses
+* The commit that caused a bug
+- Passwords saved by mistake
+Fact: You mark versions as good or bad, and it keeps halving the search until it finds the culprit.
+Level: hard
+
+Q: In standard SQL, what is the result of NULL = NULL?
+- True
+* Unknown (NULL)
+- False
+- A syntax error
+Fact: That is why SQL has a separate test, IS NULL, for finding missing values.
+Level: hard
+
+Q: What is a CAPTCHA, such as "click all the traffic lights", trying to check?
+- That you are over 18
+- That you know how to drive
+- That your screen is working
+* That you are human
+Fact: The T in CAPTCHA stands for Turing, after the computing pioneer Alan Turing.
+Level: easy
+
+Q: Which toy do programmers famously explain their code to when they are stuck?
+* A rubber duck
+- A toy dinosaur
+- A sock puppet
+- A tin robot
+Fact: Saying the problem out loud, one step at a time, often helps you to spot the mistake yourself.
+Level: easy
+
+Q: What is special about open-source software?
+- It only works online
+- It never has any bugs
+* Anyone can read its code
+- It was written by a computer
+Fact: Christine Peterson suggested the name in 1998, as "free software" sounded as if it was only about price.
+Level: easy
+
+Q: At most, how many guesses does the best "higher or lower" player need to find a number from 1 to 100?
+- 50
+* 7
+- 25
+- 10
+Fact: Guessing the middle number each time halves what is left. Programmers call this binary search.
+Level: medium
+
+Q: Unix computers count time in seconds from the start of which year?
+- 1900
+- 1984
+- 2000
+* 1970
+Fact: A signed 32-bit counter of those seconds runs out on 19 January 2038.
+Level: medium
+
+Q: Which joke message goes with the web status code 418?
+* I'm a teapot
+- I'm a toaster
+- Gone fishing
+- Do not disturb
+Fact: It comes from an April Fools' joke in 1998 about controlling coffee pots over the internet.
+Level: medium
+
+Q: The Heartbleed bug, revealed in 2014, was in which software library?
+- jQuery
+- SQLite
+* OpenSSL
+- Log4j
+Fact: It was named after the "heartbeat" feature that contained the mistake.
+Level: hard
+
+Q: In signed 8-bit two's complement, which number is 11111111?
+- 255
+* -1
+- -127
+- -128
+Fact: Read as an unsigned byte, the same eight bits would mean 255.
+Level: hard

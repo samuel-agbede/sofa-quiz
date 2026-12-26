@@ -1,0 +1,7 @@
+node_modules/
+.DS_Store
+
+# Your own questions and surprises stay on your computer.
+my-quizzes/
+surprise/*
+!surprise/bonus.example.txt

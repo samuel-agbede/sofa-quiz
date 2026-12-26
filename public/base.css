@@ -1,0 +1,64 @@
+@font-face { font-family: Shrikhand; src: url(/fonts/shrikhand.woff2) format('woff2'); font-display: block; }
+@font-face { font-family: Nunito; src: url(/fonts/nunito.woff2) format('woff2'); font-weight: 200 1000; font-display: block; }
+
+/* Colours: the party theme, then what the Christmas theme changes. */
+:root {
+  --night: #150b36;
+  --pine: #2a1a55;
+  --pill: #1f1247ea;
+  --pill-hover: #4a2f8a;
+  --shade: #150b3699;
+  --shade-deep: linear-gradient(#150b36f2, #3b1d70cc);
+  --snow: #fffaff;
+  --ice: #c5b3e6;
+  --bulb-off: #43336f;
+  --berry: #cc2563;
+  --berry-deep: #951445;
+  --gold: #ffc53d;
+  --gold-deep: #cf8a0c;
+  --green: #147a57;
+  --green-deep: #0c5239;
+  --blue: #2a63c4;
+  --blue-deep: #1a4288;
+  --display: Shrikhand, Georgia, serif;
+  --text: Nunito, ui-rounded, system-ui, sans-serif;
+}
+[data-theme=christmas] {
+  --night: #071a2b;
+  --pine: #0b2c36;
+  --pill: #0b2c36ea;
+  --pill-hover: #17505f;
+  --shade: #071a2b8c;
+  --shade-deep: linear-gradient(#071a2bf2, #0c3a4dcc);
+  --snow: #f6fcfe;
+  --ice: #a9cdd8;
+  --bulb-off: #2b525b;
+  --berry: #d0213c;
+  --berry-deep: #9d1229;
+  --blue: #2467b8;
+  --blue-deep: #17457f;
+}
+* { box-sizing: border-box; margin: 0; }
+html { -webkit-text-size-adjust: 100%; }
+body { font-family: var(--text); color: var(--snow); background: var(--night); font-weight: 700; }
+button, input { font: inherit; color: inherit; }
+button { cursor: pointer; border: 0; -webkit-tap-highlight-color: transparent; touch-action: manipulation; }
+:focus-visible { outline: 4px solid #fff; outline-offset: 3px; }
+[hidden] { display: none !important; }
+svg { display: block; }
+
+.scene, .weather { position: fixed; inset: 0; width: 100%; height: 100%; }
+.weather { pointer-events: none; }
+.twinkle { animation: twinkle 3.4s var(--d) infinite ease-in-out; }
+@keyframes twinkle { 50% { opacity: .15; } }
+
+/* The four answers keep the same colour and symbol on the TV and on phones. */
+.t0 { --tile: var(--berry); --edge: var(--berry-deep); }
+.t1 { --tile: var(--green); --edge: var(--green-deep); }
+.t2 { --tile: var(--gold); --edge: var(--gold-deep); --ink: #2c1b00; }
+.t3 { --tile: var(--blue); --edge: var(--blue-deep); }
+.tile { background: var(--tile); color: var(--ink, #fff); }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; animation-delay: 0s !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+}

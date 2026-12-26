@@ -1,0 +1,21 @@
+{
+  "name": "sofa-quiz",
+  "version": "0.1.0",
+  "description": "A quiz for your TV, with everyone's phones as buzzers. Runs on your laptop over your home Wi-Fi.",
+  "type": "module",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/samuel-agbede/sofa-quiz.git" },
+  "bin": { "sofa-quiz": "src/cli.js" },
+  "files": ["src", "public", "quizzes", "surprise/bonus.example.txt"],
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "node src/cli.js",
+    "test": "node --test \"test/*.test.js\""
+  },
+  "keywords": ["quiz", "party-game", "family", "trivia", "tv"],
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.25.0",
+    "qrcode": "^1.5.4",
+    "ws": "^8.23.4"
+  }
+}

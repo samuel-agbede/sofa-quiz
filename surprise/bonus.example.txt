@@ -1,0 +1,11 @@
+# Got some news to share? Copy this file, call the copy bonus.txt and change the words.
+# After a game, a "Bonus question" button appears on the TV. Nobody sees any of this
+# until you press it. The headline and message fill the screen after the answer.
+
+Q: Which country is shaped like a boot?
+- Greece
+* Italy
+- Norway
+- Portugal
+Headline: Guess where we're going!
+Message: The whole family is off to Italy this summer.
